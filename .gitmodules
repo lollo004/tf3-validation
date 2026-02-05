@@ -1,0 +1,6 @@
+[submodule "code/nnUNet"]
+	path = code/nnUNet
+	url = https://github.com/MIC-DKFZ/nnUNet.git
+[submodule "code/UMamba2"]
+	path = code/UMamba2
+	url = https://github.com/zhiqin1998/UMamba2.git
